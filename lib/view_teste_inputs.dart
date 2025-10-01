@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:teste/ui/shared/inputs/types/cellphone/cellphone_input.dart';
+
 import 'package:teste/ui/shared/inputs/types/emailCellphone/email_cellphone_input.dart';
 
 class ViewTesteInputs extends StatefulWidget {
@@ -42,7 +42,7 @@ class _ViewTesteInputsState extends State<ViewTesteInputs> {
               Text('Valor sem máscara no estado: $_emailCellphoneUnmaske'),
               Text('Valor com máscara no estado: $_emailCellphoneMask'),
               const SizedBox(height: 20),
-              CellphoneInput(
+              EmailCellphoneInput(
                 initialValue: '',
                 onChange: (unmaskedValue, maskedValue) {
                   setState(() {
